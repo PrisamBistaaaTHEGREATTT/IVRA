@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Downloaded models and logs
+models/**
+!models/.gitkeep
+logs/**
+!logs/.gitkeep
+
+# User recordings and generated benchmark output
+data/samples/**
+!data/samples/.gitkeep
+data/evaluation/benchmark_results.csv
+
+# Jupyter runtime state
+.ipynb_checkpoints/

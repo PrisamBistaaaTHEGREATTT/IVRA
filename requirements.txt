@@ -1,0 +1,16 @@
+# IVRA Phase 2 runtime and notebook environment
+numpy>=1.26,<3
+faster-whisper==1.2.1
+sounddevice>=0.5.1,<1
+PyAutoGUI>=0.9.54,<1
+pyttsx3>=2.98,<3
+python-dotenv>=1.0,<2
+
+# Notebook analysis and evaluation
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+jupyterlab>=4.2,<5
+ipykernel>=6.29,<8
+
+# Automated tests
+pytest>=8,<10

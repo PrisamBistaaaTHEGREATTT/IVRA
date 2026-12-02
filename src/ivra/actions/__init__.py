@@ -1,0 +1,1 @@
+"""Approved Windows desktop actions."""
